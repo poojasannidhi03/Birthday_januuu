@@ -1,0 +1,1045 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 19th Birthday Thanuu Bangaramm ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#081229,#162447,#0b1d3a);
+color:white;
+overflow-x:hidden;
+}
+
+/* Stars */
+.stars{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+pointer-events:none;
+z-index:-1;
+}
+
+.star{
+position:absolute;
+background:white;
+border-radius:50%;
+animation:twinkle 3s infinite;
+}
+
+@keyframes twinkle{
+50%{opacity:.2;}
+}
+
+/* Hearts */
+.heart{
+position:fixed;
+bottom:-50px;
+color:#f7c59f;
+pointer-events:none;
+animation:floatUp linear forwards;
+}
+
+@keyframes floatUp{
+from{
+transform:translateY(0);
+opacity:1;
+}
+to{
+transform:translateY(-120vh);
+opacity:0;
+}
+}
+
+/* Hero */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:4rem;
+color:#f7c59f;
+}
+
+.hero p{
+font-size:1.3rem;
+margin-top:15px;
+}
+
+.balloons{
+display:flex;
+gap:30px;
+margin:40px 0;
+}
+
+.balloon{
+width:140px;
+height:180px;
+border-radius:50%;
+background:linear-gradient(#ffd7ba,#d4a373);
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:90px;
+font-weight:bold;
+color:white;
+position:relative;
+animation:floatBalloon 3s ease-in-out infinite;
+box-shadow:0 0 30px rgba(212,163,115,.5);
+}
+
+.balloon::after{
+content:"";
+position:absolute;
+width:2px;
+height:80px;
+background:white;
+bottom:-80px;
+}
+
+@keyframes floatBalloon{
+50%{
+transform:translateY(-20px);
+}
+}
+
+.btn{
+padding:18px 40px;
+font-size:22px;
+border:none;
+border-radius:50px;
+background:#d4a373;
+color:white;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+
+section{
+padding:100px 12%;
+min-height:100vh;
+}
+
+.card{
+background:rgba(255,255,255,.08);
+border:1px solid #d4a373;
+border-radius:25px;
+padding:40px;
+line-height:2;
+backdrop-filter:blur(10px);
+}
+
+h2{
+text-align:center;
+color:#f7c59f;
+font-size:2.5rem;
+margin-bottom:30px;
+}
+
+.memories{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.memory-box{
+background:rgba(255,255,255,.08);
+padding:25px;
+border-radius:20px;
+border:1px solid #d4a373;
+text-align:center;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.photo{
+height:250px;
+border-radius:20px;
+border:2px dashed #d4a373;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:20px;
+background:rgba(255,255,255,.05);
+}
+
+.gift-box{
+text-align:center;
+margin-top:50px;
+}
+
+.gift-btn{
+padding:15px 35px;
+font-size:20px;
+background:#d4a373;
+border:none;
+border-radius:50px;
+color:white;
+cursor:pointer;
+}
+
+.hidden{
+display:none;
+margin-top:30px;
+font-size:1.2rem;
+line-height:2;
+}
+
+.certificate{
+padding:40px;
+border:3px solid #d4a373;
+border-radius:25px;
+text-align:center;
+background:rgba(255,255,255,.08);
+}
+
+.final{
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.ending-box{
+max-width:900px;
+padding:50px;
+border-radius:25px;
+background:rgba(255,255,255,.08);
+border:1px solid #d4a373;
+}
+
+.finalBtn{
+margin-top:30px;
+padding:18px 40px;
+border:none;
+border-radius:50px;
+background:#d4a373;
+color:white;
+font-size:20px;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars" id="stars"></div>
+
+<section class="hero">
+
+<h1>🎂 Happy Birthday Thanuu Bangaramm 🎂</h1>
+
+<p>Welcome To Your Beautiful 19th Year ❤️</p>
+
+<div class="balloons">
+<div class="balloon">1</div>
+<div class="balloon">9</div>
+</div>
+
+<button class="btn" onclick="openLetter()">
+💖 Click Me 💖
+</button>
+
+</section>
+
+<section id="letter">
+
+<h2>Dear Thanuu Bangaramm ❤️</h2>
+
+<div class="card">
+
+<p>
+Today is all about celebrating the wonderful person you are.
+You have always stood beside me during my hardest times,
+offering support, comfort and strength whenever I needed it most.
+</p>
+
+<br>
+
+<p>
+In a short time, you became one of the closest people to my heart.
+Your kindness, understanding and caring nature make you truly special.
+</p>
+
+<br>
+
+<p>
+Thank you for every conversation, every laugh, every memory,
+and every moment that made ordinary days feel brighter.
+</p>
+
+<br>
+
+<p>
+As you enter your 19th year,
+I hope your life is filled with happiness,
+success, peace, love and endless beautiful moments.
+</p>
+
+<br>
+
+<h3 style="text-align:center;color:#f7c59f;">
+Happy 19th Birthday Bangaramm ❤️
+</h3>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>✨ 19 Reasons Why You're Special ✨</h2>
+
+<div class="memories">
+
+<div class="memory-box">❤️ You always listen</div>
+<div class="memory-box">❤️ You care deeply</div>
+<div class="memory-box">❤️ You support others</div>
+<div class="memory-box">❤️ You make people smile</div>
+<div class="memory-box">❤️ You're kind</div>
+<div class="memory-box">❤️ You're thoughtful</div>
+<div class="memory-box">❤️ You're genuine</div>
+<div class="memory-box">❤️ You're understanding</div>
+<div class="memory-box">❤️ You're patient</div>
+<div class="memory-box">❤️ You're inspiring</div>
+<div class="memory-box">❤️ You're strong</div>
+<div class="memory-box">❤️ You're trustworthy</div>
+<div class="memory-box">❤️ You're comforting</div>
+<div class="memory-box">❤️ You're fun to talk to</div>
+<div class="memory-box">❤️ You're unforgettable</div>
+<div class="memory-box">❤️ You're supportive</div>
+<div class="memory-box">❤️ You're unique</div>
+<div class="memory-box">❤️ You're amazing</div>
+<div class="memory-box">❤️ You're Thanuu</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>📸 Our Memories Gallery</h2>
+
+<div class="gallery">
+<div class="photo">```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 19th Birthday Thanuu Bangaramm ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#081229,#162447,#0b1d3a);
+color:white;
+overflow-x:hidden;
+}
+
+/* Stars */
+.stars{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+pointer-events:none;
+z-index:-1;
+}
+
+.star{
+position:absolute;
+background:white;
+border-radius:50%;
+animation:twinkle 3s infinite;
+}
+
+@keyframes twinkle{
+50%{opacity:.2;}
+}
+
+/* Hearts */
+.heart{
+position:fixed;
+bottom:-50px;
+color:#f7c59f;
+pointer-events:none;
+animation:floatUp linear forwards;
+}
+
+@keyframes floatUp{
+from{
+transform:translateY(0);
+opacity:1;
+}
+to{
+transform:translateY(-120vh);
+opacity:0;
+}
+}
+
+/* Hero */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:4rem;
+color:#f7c59f;
+}
+
+.hero p{
+font-size:1.3rem;
+margin-top:15px;
+}
+
+.balloons{
+display:flex;
+gap:30px;
+margin:40px 0;
+}
+
+.balloon{
+width:140px;
+height:180px;
+border-radius:50%;
+background:linear-gradient(#ffd7ba,#d4a373);
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:90px;
+font-weight:bold;
+color:white;
+position:relative;
+animation:floatBalloon 3s ease-in-out infinite;
+box-shadow:0 0 30px rgba(212,163,115,.5);
+}
+
+.balloon::after{
+content:"";
+position:absolute;
+width:2px;
+height:80px;
+background:white;
+bottom:-80px;
+}
+
+@keyframes floatBalloon{
+50%{
+transform:translateY(-20px);
+}
+}
+
+.btn{
+padding:18px 40px;
+font-size:22px;
+border:none;
+border-radius:50px;
+background:#d4a373;
+color:white;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+
+section{
+padding:100px 12%;
+min-height:100vh;
+}
+
+.card{
+background:rgba(255,255,255,.08);
+border:1px solid #d4a373;
+border-radius:25px;
+padding:40px;
+line-height:2;
+backdrop-filter:blur(10px);
+}
+
+h2{
+text-align:center;
+color:#f7c59f;
+font-size:2.5rem;
+margin-bottom:30px;
+}
+
+.memories{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.memory-box{
+background:rgba(255,255,255,.08);
+padding:25px;
+border-radius:20px;
+border:1px solid #d4a373;
+text-align:center;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.photo{
+height:250px;
+border-radius:20px;
+border:2px dashed #d4a373;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:20px;
+background:rgba(255,255,255,.05);
+}
+
+.gift-box{
+text-align:center;
+margin-top:50px;
+}
+
+.gift-btn{
+padding:15px 35px;
+font-size:20px;
+background:#d4a373;
+border:none;
+border-radius:50px;
+color:white;
+cursor:pointer;
+}
+
+.hidden{
+display:none;
+margin-top:30px;
+font-size:1.2rem;
+line-height:2;
+}
+
+.certificate{
+padding:40px;
+border:3px solid #d4a373;
+border-radius:25px;
+text-align:center;
+background:rgba(255,255,255,.08);
+}
+
+.final{
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.ending-box{
+max-width:900px;
+padding:50px;
+border-radius:25px;
+background:rgba(255,255,255,.08);
+border:1px solid #d4a373;
+}
+
+.finalBtn{
+margin-top:30px;
+padding:18px 40px;
+border:none;
+border-radius:50px;
+background:#d4a373;
+color:white;
+font-size:20px;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars" id="stars"></div>
+
+<section class="hero">
+
+<h1>🎂 Happy Birthday Thanuu Bangaramm 🎂</h1>
+
+<p>Welcome To Your Beautiful 19th Year ❤️</p>
+
+<div class="balloons">
+<div class="balloon">1</div>
+<div class="balloon">9</div>
+</div>
+
+<button class="btn" onclick="openLetter()">
+💖 Click Me 💖
+</button>
+
+</section>
+
+<section id="letter">
+
+<h2>Dear Thanuu Bangaramm ❤️</h2>
+
+<div class="card">
+
+<p>
+Today is all about celebrating the wonderful person you are.
+You have always stood beside me during my hardest times,
+offering support, comfort and strength whenever I needed it most.
+</p>
+
+<br>
+
+<p>
+In a short time, you became one of the closest people to my heart.
+Your kindness, understanding and caring nature make you truly special.
+</p>
+
+<br>
+
+<p>
+Thank you for every conversation, every laugh, every memory,
+and every moment that made ordinary days feel brighter.
+</p>
+
+<br>
+
+<p>
+As you enter your 19th year,
+I hope your life is filled with happiness,
+success, peace, love and endless beautiful moments.
+</p>
+
+<br>
+
+<h3 style="text-align:center;color:#f7c59f;">
+Happy 19th Birthday Bangaramm ❤️
+</h3>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>✨ 19 Reasons Why You're Special ✨</h2>
+
+<div class="memories">
+
+<div class="memory-box">❤️ You always listen</div>
+<div class="memory-box">❤️ You care deeply</div>
+<div class="memory-box">❤️ You support others</div>
+<div class="memory-box">❤️ You make people smile</div>
+<div class="memory-box">❤️ You're kind</div>
+<div class="memory-box">❤️ You're thoughtful</div>
+<div class="memory-box">❤️ You're genuine</div>
+<div class="memory-box">❤️ You're understanding</div>
+<div class="memory-box">❤️ You're patient</div>
+<div class="memory-box">❤️ You're inspiring</div>
+<div class="memory-box">❤️ You're strong</div>
+<div class="memory-box">❤️ You're trustworthy</div>
+<div class="memory-box">❤️ You're comforting</div>
+<div class="memory-box">❤️ You're fun to talk to</div>
+<div class="memory-box">❤️ You're unforgettable</div>
+<div class="memory-box">❤️ You're supportive</div>
+<div class="memory-box">❤️ You're unique</div>
+<div class="memory-box">❤️ You're amazing</div>
+<div class="memory-box">❤️ You're Thanuu</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>📸 Our Memories Gallery</h2>
+
+<div class="gallery">
+<div class="photo">Add Photo 1</div>
+<div class="photo">Add Photo 2</div>
+<div class="photo">Add Photo 3</div>
+<div class="photo">Add Photo 4</div>
+</div>
+
+</section>
+
+<section>
+
+<h2>🎁 Open Your Birthday Gift</h2>
+
+<div class="gift-box">
+
+<button class="gift-btn" onclick="openGift()">
+🎁 Open Gift
+</button>
+
+<div id="giftMessage" class="hidden">
+The real gift isn't inside a box.<br>
+It's the memories, laughter and bond we share. ❤️
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>👑 Certificate Of Awesomeness 👑</h2>
+
+<div class="certificate">
+
+<h3>Awarded To</h3>
+
+<h1 style="color:#f7c59f;">Thanuu Bangaramm</h1>
+
+<p>
+For being one of the kindest,
+most caring,
+most supportive and most special people.
+</p>
+
+<h3>Valid Forever ❤️</h3>
+
+</div>
+
+</section>
+
+<section class="final">
+
+<div class="ending-box">
+
+<h2>🌙 Before You Leave...</h2>
+
+<h1 style="color:#f7c59f;">
+❤️ One Last Thing ❤️
+</h1>
+
+<p style="line-height:2;margin-top:20px;">
+
+Meeting you was one of the most beautiful things that happened in my life.
+
+Thank you for every conversation,
+every laugh,
+every memory and every moment.
+
+You became someone very close to my heart.
+
+No matter what happens,
+I will always be grateful for the memories we created together.
+
+May your 19th year be filled with happiness,
+success,
+peace,
+love and countless reasons to smile.
+
+</p>
+
+<br>
+
+<h2>
+Happy 19th Birthday Thanuu Bangaramm 🎂❤️
+</h2>
+
+<button class="finalBtn" onclick="grandSurprise()">
+🎆 Final Surprise 🎆
+</button>
+
+</div>
+
+</section>
+
+<script>
+
+function openLetter(){
+document.getElementById("letter")
+.scrollIntoView({behavior:"smooth"});
+}
+
+function openGift(){
+document.getElementById("giftMessage")
+.style.display="block";
+}
+
+function createHeart(){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(15+Math.random()*25)+"px";
+heart.style.animationDuration=(5+Math.random()*5)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},10000);
+}
+
+setInterval(createHeart,300);
+
+for(let i=0;i<120;i++){
+
+let star=document.createElement("div");
+
+star.className="star";
+
+star.style.width=Math.random()*3+"px";
+star.style.height=star.style.width;
+star.style.left=Math.random()*100+"vw";
+star.style.top=Math.random()*100+"vh";
+star.style.animationDelay=Math.random()*3+"s";
+
+document.getElementById("stars").appendChild(star);
+}
+
+function grandSurprise(){
+
+for(let i=0;i<150;i++){
+
+let item=document.createElement("div");
+
+item.innerHTML=["❤️","💖","✨","🎂","🎉","🌹"][Math.floor(Math.random()*6)];
+
+item.style.position="fixed";
+item.style.left=Math.random()*100+"vw";
+item.style.top=Math.random()*100+"vh";
+item.style.fontSize=(20+Math.random()*30)+"px";
+item.style.zIndex="9999";
+
+document.body.appendChild(item);
+
+setTimeout(()=>{
+item.style.transition="all 3s";
+item.style.transform="translateY(-200px) scale(2)";
+item.style.opacity="0";
+},100);
+
+setTimeout(()=>{
+item.remove();
+},3000);
+}
+
+alert("🎂 Happy 19th Birthday Thanuu Bangaramm ❤️");
+}
+</script>
+
+</body>
+</html>
+```
+
+</section>
+
+<section>
+
+<h2>🎁 Open Your Birthday Gift</h2>
+
+<div class="gift-box">
+
+<button class="gift-btn" onclick="openGift()">
+🎁 Open Gift
+</button>
+
+<div id="giftMessage" class="hidden">
+The real gift isn't inside a box.<br>
+It's the memories, laughter and bond we share. ❤️
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>👑 Certificate Of Awesomeness 👑</h2>
+
+<div class="certificate">
+
+<h3>Awarded To</h3>
+
+<h1 style="color:#f7c59f;">Thanuu Bangaramm</h1>
+
+<p>
+For being one of the kindest,
+most caring,
+most supportive and most special people.
+</p>
+
+<h3>Valid Forever ❤️</h3>
+
+</div>
+
+</section>
+
+<section class="final">
+
+<div class="ending-box">
+
+<h2>🌙 Before You Leave...</h2>
+
+<h1 style="color:#f7c59f;">
+❤️ One Last Thing ❤️
+</h1>
+
+<p style="line-height:2;margin-top:20px;">
+
+Meeting you was one of the most beautiful things that happened in my life.
+
+Thank you for every conversation,
+every laugh,
+every memory and every moment.
+
+You became someone very close to my heart.
+
+No matter what happens,
+I will always be grateful for the memories we created together.
+
+May your 19th year be filled with happiness,
+success,
+peace,
+love and countless reasons to smile.
+
+</p>
+
+<br>
+
+<h2>
+Happy 19th Birthday Thanuu Bangaramm 🎂❤️
+</h2>
+
+<button class="finalBtn" onclick="grandSurprise()">
+🎆 Final Surprise 🎆
+</button>
+
+</div>
+
+</section>
+
+<script>
+
+function openLetter(){
+document.getElementById("letter")
+.scrollIntoView({behavior:"smooth"});
+}
+
+function openGift(){
+document.getElementById("giftMessage")
+.style.display="block";
+}
+
+function createHeart(){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(15+Math.random()*25)+"px";
+heart.style.animationDuration=(5+Math.random()*5)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},10000);
+}
+
+setInterval(createHeart,300);
+
+for(let i=0;i<120;i++){
+
+let star=document.createElement("div");
+
+star.className="star";
+
+star.style.width=Math.random()*3+"px";
+star.style.height=star.style.width;
+star.style.left=Math.random()*100+"vw";
+star.style.top=Math.random()*100+"vh";
+star.style.animationDelay=Math.random()*3+"s";
+
+document.getElementById("stars").appendChild(star);
+}
+
+function grandSurprise(){
+
+for(let i=0;i<150;i++){
+
+let item=document.createElement("div");
+
+item.innerHTML=["❤️","💖","✨","🎂","🎉","🌹"][Math.floor(Math.random()*6)];
+
+item.style.position="fixed";
+item.style.left=Math.random()*100+"vw";
+item.style.top=Math.random()*100+"vh";
+item.style.fontSize=(20+Math.random()*30)+"px";
+item.style.zIndex="9999";
+
+document.body.appendChild(item);
+
+setTimeout(()=>{
+item.style.transition="all 3s";
+item.style.transform="translateY(-200px) scale(2)";
+item.style.opacity="0";
+},100);
+
+setTimeout(()=>{
+item.remove();
+},3000);
+}
+
+alert("🎂 Happy 19th Birthday Thanuu Bangaramm ❤️");
+}
+</script>
+
+</body>
+</html>
+```
